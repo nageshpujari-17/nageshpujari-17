@@ -1,18 +1,74 @@
 <h1 align="center">Hi 👋, I'm Nagesh Pujari</h1>
-<h3 align="center">A Software Developer from India</h3>
+<h3 align="center">AI Engineer and Full-Stack Developer from Pune, India</h3>
 
-- 💬 Ask me about **Java,Python,HTML,CSS,JavaScript,ReactJs,NodeJs,MySQL**
-
-- 📫 Connect with me: **pujarinagesh017@gmail.com**
-
-- 📄 Know about my experiences [Resume](https://drive.google.com/file/d/1MDYmztxKzKfCdb1uiXtzKp5DsTZ7QTrs/view?usp=sharing)
-
-<h3 align="left">Connect with me:</h3>
-<p align="left">
-<a href="https://linkedin.com/in/www.linkedin.com/in/nagesh-pujari-b1829222a" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/linked-in-alt.svg" alt="www.linkedin.com/in/nagesh-pujari-b1829222a" height="30" width="40" /></a>
-<a href="https://www.hackerrank.com/nagesh_pujari21" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/hackerrank.svg" alt="nagesh_pujari21" height="30" width="40" /></a>
-<a href="https://www.leetcode.com/nageshpujari-17" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/leet-code.svg" alt="nageshpujari-17" height="30" width="40" /></a>
+<p align="center">
+  <a href="https://nageshpujari-17.github.io"><b>Portfolio</b></a> ·
+  <a href="https://nageshpujari-17.github.io/Nagesh_Pujari_Resume.pdf"><b>Resume</b></a> ·
+  <a href="https://www.linkedin.com/in/nagesh-pujari-b1829222a/"><b>LinkedIn</b></a> ·
+  <a href="mailto:pujarinagesh017@gmail.com"><b>Email</b></a>
 </p>
 
-<h3 align="left">Languages and Tools:</h3>
-<p align="left"> <a href="https://getbootstrap.com" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/bootstrap/bootstrap-plain-wordmark.svg" alt="bootstrap" width="40" height="40"/> </a> <a href="https://www.w3schools.com/css/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/css3/css3-original-wordmark.svg" alt="css3" width="40" height="40"/> </a> <a href="https://www.w3.org/html/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/html5/html5-original-wordmark.svg" alt="html5" width="40" height="40"/> </a> <a href="https://www.java.com" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/java/java-original.svg" alt="java" width="40" height="40"/> </a> <a href="https://developer.mozilla.org/en-US/docs/Web/JavaScript" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/javascript/javascript-original.svg" alt="javascript" width="40" height="40"/> </a> <a href="https://www.mysql.com/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/mysql/mysql-original-wordmark.svg" alt="mysql" width="40" height="40"/> </a> <a href="https://nodejs.org" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/nodejs/nodejs-original-wordmark.svg" alt="nodejs" width="40" height="40"/> </a> <a href="https://www.python.org" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/python/python-original.svg" alt="python" width="40" height="40"/> </a> <a href="https://reactjs.org/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/react/react-original-wordmark.svg" alt="react" width="40" height="40"/> </a> </p>
+I'm a tech enthusiast who loves turning new AI into products people can trust, from the prompt to the database to the interface.
+
+- 💼 Software Engineer at **LogiQuad Solutions**
+- 🤖 I build LLM features with **Claude** and **GPT-4o**: RAG, prompt engineering, structured output and document extraction
+- 💬 Ask me about **RAG, prompt engineering, React, Node.js, TypeScript, PostgreSQL and WordPress**
+- 📝 Two **IEEE** publications in machine learning
+
+## 🚀 Featured projects
+
+### Lavan School: AI school improvement platform
+Drafts self-evaluations, gap analyses, improvement plans and lesson plans for school leaders in England, based on the evidence they upload.
+- RAG pipeline with Voyage AI embeddings and pgvector search
+- 20+ Claude prompt workflows, with guardrails against made-up facts and human review of every draft
+- **Stack:** Claude API, NestJS, TypeScript, PostgreSQL, Prisma, React, AWS
+
+### Property Management Portal
+A multi-tenant platform for the whole tenant lifecycle, from onboarding to move-out.
+- **AI Smart Import:** GPT-4o vision turns handwritten German leases into structured data for the landlord to review
+- **Digital signatures** and automatic lease PDFs, plus role-based portals and audit logging
+- **Stack:** OpenAI API, React, Node.js, Express, TypeScript, PostgreSQL, Prisma, AWS SES
+
+### More projects
+
+| Project | What it is | Built with |
+|---|---|---|
+| Debt Collection Platform | Case management with client and admin apps | NestJS, React, PostgreSQL, Docker |
+| CarpeDiem Tours | Tour booking platform | Next.js, MongoDB, Payload CMS |
+| Book Store Web App | Book store with user authentication | MongoDB, Express, React, Node.js |
+| E-Plant House | Online plant shop | PHP, JavaScript, HTML, CSS |
+| Paris Ghost Tours | Custom theme built from Figma designs | WordPress, PHP, ACF |
+| Debt Collection Website | Multi-country content site | Craft CMS, Twig |
+| Stand Together Platform | Support and learning platform | Zendesk, LearnWorlds, JavaScript |
+| Fast Food E-commerce Website | Online store with cart and checkout | WordPress, WooCommerce, Elementor |
+| WordPress Business Websites | Custom themes with editable sections | WordPress, PHP, ACF |
+| Voice-Based Phone Brand Identification | Identifies a phone's brand from a voice recording (IEEE) | Python, MFCC, Random Forest |
+| Customer Churn Prediction | Web app with 92% prediction accuracy | Python, Flask |
+
+See them all on [my portfolio](https://nageshpujari-17.github.io/#all-projects).
+
+## 🛠️ Languages and tools
+
+**AI:** Claude API, OpenAI API, RAG, prompt engineering, Voyage AI embeddings, pgvector
+
+**AI coding tools:** Claude, Cursor, GitHub Copilot, ChatGPT
+
+<p>
+  <img src="https://skillicons.dev/icons?i=ts,js,py,java,php,react,nextjs,redux,tailwind,bootstrap,html,css&perline=12" alt="TypeScript, JavaScript, Python, Java, PHP, React, Next.js, Redux, Tailwind CSS, Bootstrap, HTML, CSS">
+</p>
+<p>
+  <img src="https://skillicons.dev/icons?i=nodejs,express,nestjs,fastapi,spring,postgres,mysql,mongodb,prisma,aws,docker,wordpress&perline=12" alt="Node.js, Express, NestJS, FastAPI, Spring Boot, PostgreSQL, MySQL, MongoDB, Prisma, AWS, Docker, WordPress">
+</p>
+<p>
+  <img src="https://skillicons.dev/icons?i=git,github,gitlab,postman,figma,vscode&perline=12" alt="Git, GitHub, GitLab, Postman, Figma, VS Code">
+</p>
+
+## 🏆 Achievements
+
+- **Smart India Hackathon 2023:** finalist, winner in the internal phase
+- **Certificate of Excellence:** Retool Platform
+- **IEEE publications:** *Voice-based Mobile Phone Brand Identification* and *Customer Segmentation and Prediction with Logistic Regression and Flask Technology*
+
+## 🤝 Connect with me
+
+[LinkedIn](https://www.linkedin.com/in/nagesh-pujari-b1829222a/) · [HackerRank](https://www.hackerrank.com/nagesh_pujari21) · [LeetCode](https://www.leetcode.com/nageshpujari-17) · [pujarinagesh017@gmail.com](mailto:pujarinagesh017@gmail.com)
