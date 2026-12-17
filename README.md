@@ -24,9 +24,10 @@ Drafts self-evaluations, gap analyses, improvement plans and lesson plans for sc
 - **Stack:** Claude API, NestJS, TypeScript, PostgreSQL, Prisma, React, AWS
 
 ### Property Management Portal
-A multi-tenant platform for the whole tenant lifecycle, from onboarding to move-out.
+A multi-tenant platform for the whole tenant lifecycle, from onboarding to move-out. I worked on both the full-stack development and the AI integration.
+- **Full-stack development:** portals for landlords, admins, tenants and caretakers, backend APIs, role-based access and audit logging
+- **Digital signatures** and automatic lease PDFs
 - **AI Smart Import:** GPT-4o vision turns handwritten German leases into structured data for the landlord to review
-- **Digital signatures** and automatic lease PDFs, plus role-based portals and audit logging
 - **Stack:** OpenAI API, React, Node.js, Express, TypeScript, PostgreSQL, Prisma, AWS SES
 
 ### More projects
