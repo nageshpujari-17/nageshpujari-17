@@ -18,9 +18,10 @@ I'm a tech enthusiast who loves turning new AI into products people can trust, f
 ## 🚀 Featured projects
 
 ### Lavan School: AI school improvement platform
-Drafts self-evaluations, gap analyses, improvement plans and lesson plans for school leaders in England, based on the evidence they upload.
-- RAG pipeline with Voyage AI embeddings and pgvector search
-- 20+ Claude prompt workflows, with guardrails against made-up facts and human review of every draft
+Drafts self-evaluations, gap analyses, improvement plans and lesson plans for school leaders in England, based on the evidence they upload. I worked on both the full-stack development and the AI integration.
+- **Full-stack development:** NestJS backend features, role-based access, document storage, email, Word reports and live streaming to the React UI
+- **AI integration:** RAG pipeline with Voyage AI embeddings and pgvector search, plus 20+ Claude prompt workflows
+- **Safeguards:** prompts that limit made-up facts, and human review of every draft
 - **Stack:** Claude API, NestJS, TypeScript, PostgreSQL, Prisma, React, AWS
 
 ### Property Management Portal
