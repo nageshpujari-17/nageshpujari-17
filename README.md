@@ -35,7 +35,6 @@ A multi-tenant platform for the whole tenant lifecycle, from onboarding to move-
 
 | Project | What it is | Built with |
 |---|---|---|
-| Debt Collection Platform | Case management with client and admin apps | NestJS, React, PostgreSQL, Docker |
 | CarpeDiem Tours | Tour booking platform | Next.js, MongoDB, Payload CMS |
 | Book Store Web App | Book store with user authentication | MongoDB, Express, React, Node.js |
 | E-Plant House | Online plant shop | PHP, JavaScript, HTML, CSS |
@@ -59,7 +58,7 @@ See them all on [my portfolio](https://nageshpujari-17.github.io/#all-projects).
   <img src="https://skillicons.dev/icons?i=ts,js,py,java,php,react,nextjs,redux,tailwind,bootstrap,html,css&perline=12" alt="TypeScript, JavaScript, Python, Java, PHP, React, Next.js, Redux, Tailwind CSS, Bootstrap, HTML, CSS">
 </p>
 <p>
-  <img src="https://skillicons.dev/icons?i=nodejs,express,nestjs,fastapi,spring,postgres,mysql,mongodb,prisma,aws,docker,wordpress&perline=12" alt="Node.js, Express, NestJS, FastAPI, Spring Boot, PostgreSQL, MySQL, MongoDB, Prisma, AWS, Docker, WordPress">
+  <img src="https://skillicons.dev/icons?i=nodejs,express,nestjs,fastapi,spring,postgres,mysql,mongodb,prisma,aws,wordpress&perline=11" alt="Node.js, Express, NestJS, FastAPI, Spring Boot, PostgreSQL, MySQL, MongoDB, Prisma, AWS, WordPress">
 </p>
 <p>
   <img src="https://skillicons.dev/icons?i=git,github,gitlab,postman,figma,vscode&perline=12" alt="Git, GitHub, GitLab, Postman, Figma, VS Code">
